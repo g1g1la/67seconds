@@ -1,0 +1,17 @@
+# slots — место в руках, copies — число экземпляров на карте.
+# for — подходящие дисциплины, bonus — прибавка в процентных пунктах.
+food: {name: Чебурек, slots: 1, copies: 6, stat: 0, power: 65, info: Восстанавливает сытость.}
+drink: {name: Энергетик, slots: 1, copies: 4, stat: 1, power: 55, info: Восстанавливает энергию.}
+sweet: {sprite: sweet, name: Мальборо, slots: 1, copies: 4, stat: 2, power: 50, info: Восстанавливает рассудок.}
+rule: {name: Линейка, slots: 1, for: [draw, geo], bonus: 10, info: Экономит силы на чертежах.}
+compass: {name: Циркуль, slots: 1, for: [draw, geo], bonus: 25, info: Помогает сдать чертежи.}
+math: {name: Учебник по матану, slots: 2, for: [math], bonus: 30, info: Заводская упаковка не нарушена. Помогает с матаном.}
+ang: {name: Учебник по ангему, slots: 2, for: [ang], bonus: 30, info: Помогает с ангемом.}
+old: {name: Задания прошлых лет, slots: 1, for: [it], bonus: 32, info: Ответы по информатике.}
+calc: {name: Калькулятор, slots: 1, for: [math, ang], bonus: 17, info: Помогает с матаном и ангемом.}
+pc: {name: Ноутбук, slots: 3, for: [it, math, ang], bonus: 15, info: Помогает с ДЗ. Особенно с информатикой.}
+bag: {name: Рюкзак, slots: 2, info: Больше добычи на вылазке.}
+pillow: {name: Подушка, slots: 2, info: Дополнительные силы после отдыха.}
+tape: {name: Скотч, slots: 1, info: Чинит одну вещь.}
+usb: {name: Флешка, slots: 1, for: [it], bonus: 20, info: Помогает сдать ДЗ по информатике. Часто нужна старшекурсникам.}
+photo: {name: Фото группы, slots: 1, info: Смягчает потерю рассудка при выбытии товарища.}

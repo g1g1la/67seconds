@@ -1,0 +1,19 @@
+days: 14
+preview: 10
+seconds: 67
+speed: 218
+daily: [15, 5, 3]
+work: [0, 15, 5]
+bare: [0, 25, 12]
+rest: [0, -30, -18]
+trip: [5, 15, 5]
+tripMax: 3
+failure: 10
+teamFailure: 1
+grief: 20
+missing: 4
+breakage: 6
+# Вероятности первой и второй находки в процентах.
+find: 75
+second: 12
+bagBonus: 38
